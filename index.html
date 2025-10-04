@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nigeria Time Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="time-calculator-container">
+        <div class="time-calculator-card">
+            <div class="header">
+                <div class="header-icon-wrapper">
+                    <svg class="clock-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <h1 class="main-title">Nigeria Time Calculator</h1>
+                </div>
+                <p class="subtitle">Add hours and minutes to calculate future time</p>
+            </div>
+
+            <div class="current-time-display">
+                <p class="time-label">Current Time in Nigeria (WAT)</p>
+                <div class="current-time" id="currentTime">--:--:-- --</div>
+                <p class="current-date" id="currentDate">Loading...</p>
+            </div>
+
+            <div class="input-section">
+                <div class="input-grid">
+                    <div class="input-group">
+                        <label class="input-label">
+                            <svg class="plus-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                            Hours to Add
+                        </label>
+                        <input type="number" min="0" placeholder="0" id="hoursInput" class="time-input">
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label">
+                            <svg class="plus-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                            Minutes to Add
+                        </label>
+                        <input type="number" min="0" placeholder="0" id="minutesInput" class="time-input">
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button onclick="calculateTime()" class="btn btn-primary">Calculate Time</button>
+                    <button onclick="resetInputs()" class="btn btn-secondary">
+                        <svg class="reset-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="1 4 1 10 7 10"></polyline>
+                            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+                        </svg>
+                        Reset
+                    </button>
+                </div>
+            </div>
+
+            <div id="resultDisplay" class="result-display" style="display: none;">
+                <p class="result-label" id="resultLabel"></p>
+                <div class="result-time" id="resultTime">--:--:-- --</div>
+                <p class="result-date" id="resultDate">--</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
